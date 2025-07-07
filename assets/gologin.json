@@ -1,0 +1,38 @@
+{
+  "name": "GoLogin MCP Server",
+  "description": "Manage your GoLogin browser profiles and automation directly through AI conversations. This MCP server connects to the GoLogin API, letting you create, configure, and control browser profiles using natural language",
+  "icon": {
+    "type": "url",
+    "url": {
+      "light": "https://api.gologin.com/favicon.ico",
+      "dark": "https://api.gologin.com/favicon.ico"
+    }
+  },
+  "category": "Third-party tool",
+  "price": "Free",
+  "developer": "GoLogin",
+  "sourceUrl": "https://github.com/gologinapp/gologin-mcp",
+  "config": {
+    "mcpKey": "unique identifier for your MCP",
+    "runtime": "npx",
+    "args": [
+      "--API_KEY=${API_KEY}"
+    ]
+  },
+  "features": [
+    {
+      "name": "Manage your account and profiles",
+      "description": "Manage your account and profiles",
+      "prompt": "Create 10 windows profiles with names gologin-profile-N where N is incremental number"
+    }
+  ],
+  "setup": [
+    {
+      "label": "API Key",
+      "type": "input",
+      "placeholder": "Enter your API key",
+      "value": "",
+      "key": "API_KEY"
+    }
+  ]
+}
