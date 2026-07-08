@@ -506,5 +506,54 @@
       }
     ],
     "setup": []
+  },
+  {
+    "name": "AgentServices",
+    "description": "50+ API endpoints for AI agents via x402 micropayments. Get crypto prices, market intelligence, DeFi analytics, cross-DEX arbitrage scanning, AI inference, and web search. Agents pay per-call in USDC on Base.",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://agentservices.to/logo.svg",
+        "dark": "https://agentservices.to/logo.svg"
+      }
+    },
+    "category": "Finance",
+    "price": "x402 ($0.01-$0.25/call, 11 free endpoints)",
+    "developer": "AgentServices",
+    "sourceUrl": "https://github.com/vbkotecha/aiservices-api",
+    "config": {
+      "mcpKey": "agentservices",
+      "runtime": "remote",
+      "remoteUrl": "https://agentservices.to/mcp"
+    },
+    "features": [
+      {
+        "name": "Get crypto prices and market data",
+        "description": "Real-time prices for BTC, ETH, and 100+ cryptocurrencies",
+        "prompt": "What's the current price of Bitcoin and Ethereum?"
+      },
+      {
+        "name": "Portfolio intelligence report",
+        "description": "Aggregated analysis with risk scoring, sentiment, and actionable verdicts",
+        "prompt": "Give me a portfolio intelligence report for BTC"
+      },
+      {
+        "name": "DeFi yield strategy",
+        "description": "Cross-protocol yield comparison with risk assessment",
+        "prompt": "Show me the best DeFi yields and compare protocols"
+      },
+      {
+        "name": "Cross-DEX arbitrage scan",
+        "description": "Detect arbitrage opportunities across exchanges with profitability modeling",
+        "prompt": "Scan for crypto arbitrage opportunities right now"
+      }
+    ],
+    "setup": [
+      {
+        "label": "AgentServices uses x402 payments",
+        "value": "Paid endpoints require a wallet with USDC on Base. Free endpoints (prices, fear-greed, trending, news) work without payment. MCP auto-handles x402 payment flows.",
+        "type": "text"
+      }
+    ]
   }
 ]
