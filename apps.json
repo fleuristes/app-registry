@@ -506,5 +506,48 @@
       }
     ],
     "setup": []
+  },
+  {
+    "name": "Tap",
+    "description": "Browser MCP for logged-in tasks — runs in your own Chrome, credentials stay local, zero-token deterministic replay.",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://raw.githubusercontent.com/fleuristes/app-registry/refs/heads/main/assets/tap.png",
+        "dark": "https://raw.githubusercontent.com/fleuristes/app-registry/refs/heads/main/assets/tap.png"
+      }
+    },
+    "category": "Browser Automation",
+    "price": "Free",
+    "developer": "LeonTing1010",
+    "sourceUrl": "https://github.com/LeonTing1010/tap",
+    "config": {
+      "mcpKey": "tap",
+      "runtime": "npx",
+      "args": [
+        "-y",
+        "@taprun/cli",
+        "mcp",
+        "start"
+      ]
+    },
+    "features": [
+      {
+        "name": "Run a saved tap",
+        "description": "Replay a previously captured browser task deterministically in your own Chrome",
+        "prompt": "Run my saved tap for..."
+      },
+      {
+        "name": "Capture a new browser task",
+        "description": "Record a new browser task and save it as a reusable tap",
+        "prompt": "Capture a new tap that..."
+      },
+      {
+        "name": "List available taps",
+        "description": "List the browser tasks you have saved",
+        "prompt": "List my available taps"
+      }
+    ],
+    "setup": []
   }
 ]
