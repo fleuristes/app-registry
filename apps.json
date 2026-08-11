@@ -506,5 +506,49 @@
       }
     ],
     "setup": []
+  },
+  {
+    "name": "HumanPen",
+    "description": "Lower the AI-detection score on a Word/PowerPoint/PDF document so it reads as human-written, keeping every fact, number, table and all formatting intact.",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://raw.githubusercontent.com/humanpen/humanpen-mcp/master/brand/humanpen-mcp-logo.png",
+        "dark": "https://raw.githubusercontent.com/humanpen/humanpen-mcp/master/brand/humanpen-mcp-logo.png"
+      }
+    },
+    "category": "Productivity",
+    "price": "Free credits, then paid",
+    "developer": "HumanPen",
+    "sourceUrl": "https://github.com/humanpen/humanpen-mcp",
+    "config": {
+      "mcpKey": "humanpen",
+      "runtime": "npx",
+      "args": [
+        "-y",
+        "humanpen-mcp"
+      ]
+    },
+    "setup": [
+      {
+        "label": "Create a HumanPen API key",
+        "value": "Create an API key at [https://humanpen.net/settings/api-keys](https://humanpen.net/settings/api-keys). New accounts get free credits.",
+        "type": "text"
+      },
+      {
+        "label": "HumanPen API key",
+        "type": "input",
+        "placeholder": "hp_...",
+        "value": "Enter your HumanPen API key",
+        "key": "HUMANPEN_API_KEY"
+      }
+    ],
+    "features": [
+      {
+        "name": "Lower a document's AI-detection score",
+        "description": "Rewrite a .docx/.pptx so it reads as human-written and scores lower on AI detectors, keeping formatting, tables and citations intact.",
+        "prompt": "Humanize thesis.docx so it passes an AI-writing check, keeping the formatting."
+      }
+    ]
   }
 ]
