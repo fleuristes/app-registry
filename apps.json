@@ -509,7 +509,7 @@
   },
   {
     "name": "HumanPen",
-    "description": "Lower the AI-detection score on a Word/PowerPoint/PDF document so it reads as human-written, keeping every fact, number, table and all formatting intact.",
+    "description": "A document-level AI humanizer that rewrites a .docx/.pptx in place so it reads as human-written — whole file, selected passages, or Turnitin/iThenticate-flagged text — keeping formatting, tables, images, citations and formulas intact.",
     "icon": {
       "type": "url",
       "url": {
