@@ -506,5 +506,52 @@
       }
     ],
     "setup": []
+  },
+  {
+    "name": "SendPulse",
+    "description": "Empower AI agents with SendPulse email, CRM, chatbot, SMTP, and course automation",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://raw.githubusercontent.com/fleuristes/app-registry/heads/main/assets/sendpulse.svg",
+        "dark": "https://raw.githubusercontent.com/fleuristes/app-registry/heads/main/assets/sendpulse.svg"
+      }
+    },
+    "category": "Marketing",
+    "price": "Free",
+    "developer": "SendPulse",
+    "sourceUrl": "https://github.com/sendpulse/mcp-server",
+    "config": {
+      "mcpKey": "sendpulse",
+      "runtime": "remote",
+      "remoteUrl": "https://mcp.sendpulse.com/mcp"
+    },
+    "features": [
+      {
+        "name": "Chatbots",
+        "description": "Run chatbots across Instagram, Facebook, WhatsApp, and other social media.",
+        "prompt": "Send a message to Emily Parker from FlowersShop on Instagram: \"{{name}}, thank you for your order!\""
+      },
+      {
+        "name": "CRM",
+        "description": "Handle CRM contacts, deals, pipelines, tasks, and products",
+        "prompt": "Add the comment \"Awaiting payment by October 5, 2026\" to deal 7876"
+      },
+      {
+        "name": "Marketing emails",
+        "description": "Send email campaigns and manage templates, contacts, and analytics.",
+        "prompt": "Create an email campaign named \"July Sale\" with the subject \"30% Off Roses\". Use sales@flowersshop.com as the sender. the \"Clients\" mailing list, and the \"Sale\" template. Schedule it for tomorrow at 11:00 AM."
+      },
+      {
+        "name": "Transactional emails",
+        "description": "Deliver, track, and analyze transactional emails",
+        "prompt": "Send an email through SMTP from FlowersShop (sales@flowersshop.com) to alex.fox@gmail.com with the subject \"Your order has shipped\" and the following message: \"Your order #{{order_number}} has been handed over to the delivery carrier\""
+      },
+      {
+        "name": "Online courses",
+        "description": "Manage courses and keep students’ progress on track",
+        "prompt": "Add student Anna Miller (a.miller@gmail.com) to the \"SMM Basic\" course and mark the enrollment as paid"
+      }
+    ]
   }
 ]
