@@ -507,4 +507,49 @@
     ],
     "setup": []
   }
+,
+  {
+    "name": "Equalang",
+    "description": "Translate documents, slides, spreadsheets and e-books with layout preservation where supported; translate text and subtitles, and transcribe recordings. Requires an Equalang API key and credits. Files are uploaded to Equalang for processing.",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://github.com/user-attachments/assets/280f83a6-64e4-4a96-ac10-83efd0e84d49",
+        "dark": "https://github.com/user-attachments/assets/280f83a6-64e4-4a96-ac10-83efd0e84d49"
+      }
+    },
+    "category": "Productivity",
+    "price": "Paid (account credits)",
+    "developer": "Equalang",
+    "sourceUrl": "https://github.com/equalang/equalang-mcp",
+    "config": {
+      "mcpKey": "equalang",
+      "runtime": "npx",
+      "args": [
+        "-y",
+        "@equalang/mcp@0.2.4"
+      ]
+    },
+    "features": [
+      {
+        "name": "Translate a document",
+        "description": "Translate whole files with layout preservation where supported and estimate costs before processing.",
+        "prompt": "Estimate the cost to translate this document into English, then ask for my confirmation before starting."
+      },
+      {
+        "name": "Transcribe a recording",
+        "description": "Convert an audio or video recording into original-language text.",
+        "prompt": "Estimate the cost to transcribe this recording, then ask for my confirmation before processing."
+      }
+    ],
+    "setup": [
+      {
+        "label": "Equalang API key",
+        "type": "input",
+        "placeholder": "Enter your Equalang API key",
+        "value": "",
+        "key": "EQUALANG_API_KEY"
+      }
+    ]
+  }
 ]
