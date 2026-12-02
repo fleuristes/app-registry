@@ -506,5 +506,64 @@
       }
     ],
     "setup": []
+  },
+  {
+    "name": "Just MCP Work (macOS)",
+    "description": "Discover and run tasks in a local workspace on macOS, with compact results and logs on demand.",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://raw.githubusercontent.com/fleuristes/app-registry/refs/heads/main/assets/just-mcp-work.svg",
+        "dark": "https://raw.githubusercontent.com/fleuristes/app-registry/refs/heads/main/assets/just-mcp-work.svg"
+      }
+    },
+    "category": "Utilities",
+    "price": "Free",
+    "developer": "palchukovsky",
+    "sourceUrl": "https://github.com/palchukovsky/just-mcp-work",
+    "config": {
+      "mcpKey": "just-mcp-work",
+      "runtime": "/usr/bin/env",
+      "args": [
+        "--",
+        "${JMW_EXECUTABLE}",
+        "serve",
+        "--root",
+        "${JMW_WORKSPACE}"
+      ]
+    },
+    "features": [
+      {
+        "name": "Discover workspace tasks",
+        "description": "List tasks from the project's configured runners, including Just, Make, Go, CMake, and Docker.",
+        "prompt": "List the build and test tasks available in this workspace."
+      },
+      {
+        "name": "Run a task",
+        "description": "Start a declared task, check its result, and retrieve the relevant part of its logs.",
+        "prompt": "Run the project's test task and show the error if it fails."
+      }
+    ],
+    "setup": [
+      {
+        "label": "Prepare the workspace on macOS",
+        "type": "text",
+        "value": "[Install Just MCP Work](https://github.com/palchukovsky/just-mcp-work#install). In a fresh workspace, run `just-mcp-work init --write-mcp-config=false` and choose the runner permissions. Fleur manages this client's launch configuration."
+      },
+      {
+        "label": "Just MCP Work executable",
+        "type": "input",
+        "placeholder": "Absolute path from command -v just-mcp-work",
+        "value": "",
+        "key": "JMW_EXECUTABLE"
+      },
+      {
+        "label": "Initialized workspace directory",
+        "type": "input",
+        "placeholder": "Absolute path from pwd in the workspace root",
+        "value": "",
+        "key": "JMW_WORKSPACE"
+      }
+    ]
   }
 ]
