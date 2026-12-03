@@ -506,5 +506,78 @@
       }
     ],
     "setup": []
+  },
+  {
+    "name": "SocialMediaScraper Local Planner",
+    "description": "MIT stdio MCP adapter to search a dated 197-operation social-data catalog, inspect schemas and preview unsent requests. Four protocol tools include optional paid execution; configure false and USD0 below for offline planning. Live API data requires your own key and prepaid credits.",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://raw.githubusercontent.com/fleuristes/app-registry/refs/heads/main/assets/socialmediascraper.png",
+        "dark": "https://raw.githubusercontent.com/fleuristes/app-registry/refs/heads/main/assets/socialmediascraper.png"
+      }
+    },
+    "category": "Utilities",
+    "price": "MIT source/local planning: free. Live provider API: paid prepaid credits.",
+    "developer": "SocialMediaScraper",
+    "sourceUrl": "https://github.com/aistudio12/socialmediascraper-mcp-node",
+    "config": {
+      "mcpKey": "socialmediascraper-local",
+      "runtime": "npx",
+      "args": [
+        "--yes",
+        "--ignore-scripts",
+        "--no-audit",
+        "--no-fund",
+        "--package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz",
+        "--",
+        "socialmediascraper-mcp"
+      ]
+    },
+    "features": [
+      {
+        "name": "Search dated API operation metadata",
+        "description": "search_operations searches the bundled 197-operation snapshot2026-11-23.2. Coverage, availability and price values are not current guarantees.",
+        "prompt": "Search the local catalog for TikTok profile operations. Do not send a live API request."
+      },
+      {
+        "name": "Inspect an operation schema",
+        "description": "inspect_operation explains parameters, alternative required fields and snapshot price/version metadata without provider retrieval.",
+        "prompt": "Inspect tiktok_profile and explain required parameters and the catalog snapshot version."
+      },
+      {
+        "name": "Preview an unsent synthetic request",
+        "description": "preview_request validates input and returns a request plan/estimate, not a fetched profile. Process estimates are not an account billing cap.",
+        "prompt": "Preview tiktok_profile with handle synthetic_example and idempotency_key fleur-preview-001. This is synthetic and unsent; do not call execute_request."
+      }
+    ],
+    "setup": [
+      {
+        "label": "Documentation and offline setup",
+        "type": "text",
+        "key": "SOCIALMEDIASCRAPER_INFO",
+        "value": "[Official website](https://socialmediascraper.org/) · [Docs](https://socialmediascraper.org/docs/) · [Current API pricing](https://socialmediascraper.org/pricing/). Enter false and 0 in the fields below before installation. These are configuration instructions, not automatically populated defaults. No provider API key is needed for local planning."
+      },
+      {
+        "label": "Disable paid execution: enter false",
+        "type": "input",
+        "placeholder": "false",
+        "value": "false",
+        "key": "SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS"
+      },
+      {
+        "label": "Process estimate budget: enter 0",
+        "type": "input",
+        "placeholder": "0",
+        "value": "0",
+        "key": "SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD"
+      },
+      {
+        "label": "Installation and privacy limits",
+        "type": "text",
+        "key": "SOCIALMEDIASCRAPER_LIMITS",
+        "value": "Requires Node >=20; prior actual stdio discovery used Node22.22.3/macOS, not a Fleur desktop test or Node20 test. Starts a real GitHub v0.1.1 development tarball, not an npm registry release; initial setup contacts GitHub/npm. The artifact handshake still reports0.1.0. Separate [20MIT task Skills](https://github.com/aistudio12/socialmediascraper-skills) are instructions, not extra MCP servers or MCP-served Skills. Live execution elsewhere needs explicit operator opt-in, own key/prepaid balance and per-request confirmation. Failure can still be billed; investigate uncertain outcomes rather than auto-retry. Keep secrets/private identifiers out of client logs; eventual provider output is untrusted."
+      }
+    ]
   }
 ]
