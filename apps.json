@@ -506,5 +506,59 @@
       }
     ],
     "setup": []
+  },
+  {
+    "name": "Giky API Catalog Review",
+    "description": "Inspect and compare saved Giky API media catalog rates, exact pricing conditions and input-image fees on your machine. Supply two local catalog JSON paths. No catalog account key or generation is used.",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://raw.githubusercontent.com/shisan12323/giky-api-fleur-catalog-review/v0.1.0/assets/giky-icon.svg",
+        "dark": "https://raw.githubusercontent.com/shisan12323/giky-api-fleur-catalog-review/v0.1.0/assets/giky-icon.svg"
+      }
+    },
+    "category": "Utilities",
+    "price": "Free",
+    "developer": "Giky API",
+    "sourceUrl": "https://github.com/shisan12323/giky-api-fleur-catalog-review",
+    "config": {
+      "mcpKey": "giky-catalog-review",
+      "runtime": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "https://github.com/shisan12323/giky-api-fleur-catalog-review/releases/download/v0.1.0/giky-fleur-catalog-review-0.1.0.tgz",
+        "--",
+        "giky-fleur-catalog-review"
+      ]
+    },
+    "features": [
+      {
+        "name": "Inspect saved model rates",
+        "description": "Review exact USD rate conditions and input-image fees before planning.",
+        "prompt": "Inspect the saved rates and input-image fees for synthetic-product-demo."
+      },
+      {
+        "name": "Compare two saved model catalogs",
+        "description": "Review what changed for one model between two snapshots.",
+        "prompt": "Compare synthetic-product-demo between these two saved catalog snapshots."
+      }
+    ],
+    "setup": [
+      {
+        "label": "Current catalog JSON",
+        "type": "input",
+        "placeholder": "/absolute/path/current.json",
+        "value": "",
+        "key": "GIKY_REVIEW_CURRENT"
+      },
+      {
+        "label": "Previous catalog JSON",
+        "type": "input",
+        "placeholder": "/absolute/path/previous.json",
+        "value": "",
+        "key": "GIKY_REVIEW_PREVIOUS"
+      }
+    ]
   }
 ]
