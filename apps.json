@@ -528,7 +528,7 @@
       "runtime": "npx",
       "args": [
         "-y",
-        "dark-money-mcp@1.1.2"
+        "dark-money-mcp@1.2.2"
       ]
     },
     "features": [
@@ -543,9 +543,9 @@
         "prompt": "Generate a Dark Money cashback link for a store"
       },
       {
-        "name": "Track a store",
-        "description": "Track a store for cashback",
-        "prompt": "Track a store with Dark Money"
+        "name": "Join Dark Money",
+        "description": "Create a free Dark Money membership; sends the member's name and email to the Dark Money API",
+        "prompt": "Join Dark Money"
       }
     ],
     "setup": []
