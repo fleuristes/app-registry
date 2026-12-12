@@ -507,4 +507,47 @@
     ],
     "setup": []
   }
+  
+,
+  {
+    "name": "Dark Money",
+    "description": "Cashback you can trust. Members earn cashback at 200+ online stores and growing, plus local businesses, and receive 70% of the commission we receive. Free to join.",
+    "icon": {
+      "type": "url",
+      "url": {
+        "light": "https://raw.githubusercontent.com/fleuristes/app-registry/refs/heads/main/assets/dark-money-light.svg",
+        "dark": "https://raw.githubusercontent.com/fleuristes/app-registry/refs/heads/main/assets/dark-money-dark.svg"
+      }
+    },
+    "category": "Finance",
+    "price": "Free",
+    "developer": "StrangeFawkes LLC",
+    "sourceUrl": "https://github.com/jamesdamonstone/dark-money-mcp",
+    "config": {
+      "mcpKey": "dark-money",
+      "runtime": "npx",
+      "args": [
+        "-y",
+        "dark-money-mcp@1.2.2"
+      ]
+    },
+    "features": [
+      {
+        "name": "Search cashback programs",
+        "description": "Search cashback programs across 200+ online stores",
+        "prompt": "Search Dark Money for cashback programs"
+      },
+      {
+        "name": "Generate cashback link",
+        "description": "Generate a cashback link for a store so members earn cashback",
+        "prompt": "Generate a Dark Money cashback link for a store"
+      },
+      {
+        "name": "Join Dark Money",
+        "description": "Create a free Dark Money membership; sends the member's name and email to the Dark Money API",
+        "prompt": "Join Dark Money"
+      }
+    ],
+    "setup": []
+  }
 ]
